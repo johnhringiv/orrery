@@ -88,7 +88,7 @@ def gen_date_ring():
     step = 360 / 31
     for day in range(1, 32):
         a = day * step
-        x, y = polar(cc, 212 * F, a)
+        x, y = polar(cc, 220 * F, a)
         t = glyph_tile(str(day), DATE_SIZE, DATE_GRAY, a)
         img.alpha_composite(t, (round(x - 32 * F), round(y - 32 * F)))
     return img.resize((W, W), Image.LANCZOS)
