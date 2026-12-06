@@ -132,7 +132,7 @@
     </PartImage>
 
     <!-- flange furniture on top: tick ring, rotating date ring, fixed pointer -->
-    <PartImage x="0" y="0" width="450" height="450" name="tick_ring">
+    <PartImage x="-8" y="-8" width="466" height="466" name="tick_ring">
       <Variant mode="AMBIENT" target="alpha" value="140"/>
       <Image resource="tick_ring"/>
     </PartImage>
